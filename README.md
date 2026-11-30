@@ -16,9 +16,9 @@
 I'm a **Computer Science student at IFSP** interested in software development, mobile applications, and game development. I enjoy learning by building things, experimenting with different technologies, and turning ideas into practical projects.
 
 - 🎓 Computer Science student at **IFSP**
-- 📱 Developing **RotaCerta**, a mobile app focused on safer journeys
-- 🎮 Exploring game development with **C++** and **raylib**
-- 🧩 Interested in application development, geolocation, and interactive systems
+- 💻 Passionate about **software development** and building applications
+- 🎮 Exploring **game development** with **C++** and **raylib**
+- 🚀 Interested in programming, software engineering, and creating interactive experiences
 
 ## 🧭 Navigation
 
