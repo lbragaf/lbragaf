@@ -53,7 +53,8 @@ The technologies below reflect tools I've used in projects, coursework, and hand
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
 </p>
-## 🚀 Featured project
+
+### 🚀 Featured project
 
 <a href="https://github.com/lbragaf/RotaCerta">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=lbragaf&repo=RotaCerta&theme=github_dark&hide_border=true" alt="RotaCerta repository card" />
