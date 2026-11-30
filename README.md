@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=180&section=header&text=Leandro%20Braga&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%20Developer&descAlignY=60&descSize=16" width="100%" alt="Leandro Braga profile banner" />
 
@@ -54,19 +54,27 @@ The technologies below reflect tools I've used in projects, coursework, and hand
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
 </p>
 
-### 🚀 Featured project
+## 🚀 Featured projects
 
-<a href="https://github.com/lbragaf/RotaCerta">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lbragaf&repo=RotaCerta&theme=github_dark&hide_border=true" alt="RotaCerta repository card" />
-</a>
+### 📱 [RotaCerta](https://github.com/lbragaf/RotaCerta)
 
-### RotaCerta — safer journeys through technology
-
-A mobile application project focused on helping people plan and follow journeys. The project explores route creation, geolocation, checkpoints, and sharing trip progress.
+A mobile application focused on making journeys safer through technology. It allows users to create routes, visualize them on interactive maps, define checkpoints, and monitor their journey progress.
 
 **Main technologies:** TypeScript, React Native, Expo, MapTiler, OpenRouteService, and AsyncStorage.
 
-[![View repository](https://img.shields.io/badge/Explore-RotaCerta-238636?style=for-the-badge&logo=github)](https://github.com/lbragaf/RotaCerta)
+[![Explore RotaCerta](https://img.shields.io/badge/Explore-RotaCerta-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lbragaf/RotaCerta)
+
+---
+
+### 🎮 [BlockWorld](https://github.com/lbragaf/BlockWorld)
+
+A 3D voxel-based game project developed in C++ using raylib, inspired by Minecraft. The project explores procedural terrain generation with FastNoise, chunk management, block interaction, and real-time 3D rendering.
+
+**Main technologies:** C++, raylib, and FastNoiseLite.
+
+**Key concepts:** Voxel rendering, procedural generation, chunk-based world management, and raycasting for block interaction.
+
+[![Explore BlockWorld](https://img.shields.io/badge/Explore-BlockWorld-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lbragaf/BlockWorld)
 
 ## 📊 GitHub activity
 
