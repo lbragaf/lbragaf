@@ -1,48 +1,98 @@
-<div align="center">Hi, I'm Leandro Braga 👋
-Software Development Student | Mobile Development | Game Development
-I'm a Computer Science student at IFSP, interested in building applications and interactive experiences.
-I enjoy learning by creating projects, exploring new technologies, and solving problems through code.
+<div align="center">
 
-</div>🧰 Technologies & Tools
-These are technologies and tools I've used in projects and hands-on learning.
-Languages
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=180&section=header&text=Leandro%20Braga&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%20Developer&descAlignY=60&descSize=16" width="100%" alt="Leandro Braga profile banner" />
+
+<a href="https://github.com/lbragaf">
+  <img src="https://komarev.com/ghpvc/?username=lbragaf&style=flat-square&color=238636" alt="Profile views" />
+</a>
+<a href="https://github.com/lbragaf?tab=followers">
+  <img src="https://img.shields.io/github/followers/lbragaf?style=flat-square&logo=github&color=238636" alt="GitHub followers" />
+</a>
+
+</div>
+
+## 👋 About me
+
+I'm a **Computer Science student at IFSP** interested in software development, mobile applications, and game development. I enjoy learning by building things, experimenting with different technologies, and turning ideas into practical projects.
+
+- 🎓 Computer Science student at **IFSP**
+- 📱 Developing **RotaCerta**, a mobile app focused on safer journeys
+- 🎮 Exploring game development with **C++** and **raylib**
+- 🧩 Interested in application development, geolocation, and interactive systems
+
+## 🧭 Navigation
+
+[About me](#-about-me) · [Technologies](#-technologies--tools) · [Featured project](#-featured-project) · [GitHub activity](#-github-activity) · [Contribution snake](#-contribution-snake)
+
+## 🛠️ Technologies & tools
+
+The technologies below reflect tools I've used in projects, coursework, and hands-on experimentation.
+
+### Languages
 <p>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-</p>Frameworks & Development
+</p>
+
+### Frameworks, libraries & runtime
 <p>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
   <img src="https://img.shields.io/badge/raylib-8CC84B?style=for-the-badge&logo=raylib&logoColor=white" alt="raylib" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-</p>Tools, 3D & Integrations
+</p>
+
+### Tools & integrations
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
-</p>Also explored in projects: MapTiler, OpenRouteService, and AsyncStorage.
-🚀 Featured Projects
-RotaCerta
-A mobile application project focused on safer journeys, route tracking, and sharing trip progress.
+</p>
 
-Built with: TypeScript, React Native, Expo, MapTiler, OpenRouteService, and AsyncStorage.
-C++ Game Development
-Experiments and projects using C++ and raylib, including gameplay systems, 3D models, movement, collisions, entities, and animation workflows.
-📊 GitHub Statistics
+**Also used in projects:** MapTiler · OpenRouteService · AsyncStorage · REST APIs
+
+## 🚀 Featured project
+
+<a href="https://github.com/lbragaf/RotaCerta">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lbragaf&repo=RotaCerta&theme=github_dark&hide_border=true" alt="RotaCerta repository card" />
+</a>
+
+### RotaCerta — safer journeys through technology
+
+A mobile application project focused on helping people plan and follow journeys. The project explores route creation, geolocation, checkpoints, and sharing trip progress.
+
+**Main technologies:** TypeScript, React Native, Expo, MapTiler, OpenRouteService, and AsyncStorage.
+
+[![View repository](https://img.shields.io/badge/Explore-RotaCerta-238636?style=for-the-badge&logo=github)](https://github.com/lbragaf/RotaCerta)
+
+## 📊 GitHub activity
+
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lbragaf&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Leandro's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lbragaf&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
-</div><div align="center">
-  <img src="https://streak-stats.demolab.com?user=lbragaf&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>🐍 Contribution Snake
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lbragaf&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lbragaf&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=lbragaf&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+## 🐍 Contribution snake
+
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lbragaf/lbragaf/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lbragaf/lbragaf/output/github-contribution-grid-snake.svg">
-    <img alt="Snake animation showing my GitHub contributions" src="https://raw.githubusercontent.com/lbragaf/lbragaf/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lbragaf/lbragaf/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lbragaf/lbragaf/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/lbragaf/lbragaf/output/github-contribution-grid-snake.svg" />
   </picture>
-</div><div align="center">Thanks for visiting! ✨
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for stopping by!**  
 Feel free to explore my repositories and follow my progress.
+
 </div>
