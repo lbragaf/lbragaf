@@ -56,16 +56,6 @@ The technologies below reflect tools I've used in projects, coursework, and hand
 
 ## 🚀 Featured projects
 
-### 📱 [RotaCerta](https://github.com/lbragaf/RotaCerta)
-
-A mobile application focused on making journeys safer through technology. It allows users to create routes, visualize them on interactive maps, define checkpoints, and monitor their journey progress.
-
-**Main technologies:** TypeScript, React Native, Expo, MapTiler, OpenRouteService, and AsyncStorage.
-
-[![Explore RotaCerta](https://img.shields.io/badge/Explore-RotaCerta-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lbragaf/RotaCerta)
-
----
-
 ### 🎮 [BlockWorld](https://github.com/lbragaf/BlockWorld)
 
 A 3D voxel-based game project developed in C++ using raylib, inspired by Minecraft. The project explores procedural terrain generation with FastNoise, chunk management, block interaction, and real-time 3D rendering.
@@ -75,6 +65,16 @@ A 3D voxel-based game project developed in C++ using raylib, inspired by Minecra
 **Key concepts:** Voxel rendering, procedural generation, chunk-based world management, and raycasting for block interaction.
 
 [![Explore BlockWorld](https://img.shields.io/badge/Explore-BlockWorld-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lbragaf/BlockWorld)
+
+---
+
+### 📱 [RotaCerta](https://github.com/lbragaf/RotaCerta)
+
+A mobile application focused on making journeys safer through technology. It allows users to create routes, visualize them on interactive maps, define checkpoints, and monitor their journey progress.
+
+**Main technologies:** TypeScript, React Native, Expo, MapTiler, OpenRouteService, and AsyncStorage.
+
+[![Explore RotaCerta](https://img.shields.io/badge/Explore-RotaCerta-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lbragaf/RotaCerta)
 
 ## 📊 GitHub activity
 
