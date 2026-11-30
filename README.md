@@ -2,15 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=180&section=header&text=Leandro%20Braga&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%20Developer&descAlignY=60&descSize=16" width="100%" alt="Leandro Braga profile banner" />
 
-<a href="https://github.com/lbragaf">
-  <img src="https://komarev.com/ghpvc/?username=lbragaf&style=flat-square&color=238636" alt="Profile views" />
-</a>
-<a href="https://github.com/lbragaf?tab=followers">
-  <img src="https://img.shields.io/github/followers/lbragaf?style=flat-square&logo=github&color=238636" alt="GitHub followers" />
-</a>
-
-</div>
-
 ## 👋 About me
 
 I'm a **Computer Science student at IFSP** interested in software development, mobile applications, and game development. I enjoy learning by building things, experimenting with different technologies, and turning ideas into practical projects.
