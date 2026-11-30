@@ -58,7 +58,7 @@ The technologies below reflect tools I've used in projects, coursework, and hand
 
 ### 🎮 [BlockWorld](https://github.com/lbragaf/BlockWorld)
 
-A 3D voxel-based game project developed in C++ using raylib, inspired by Minecraft. The project explores procedural terrain generation with FastNoise, chunk management, block interaction, and real-time 3D rendering.
+A 3D voxel-based game project developed in C++ using raylib, inspired by Minecraft. The project explores procedural terrain generation with FastNoiseLite, chunk management, block interaction, and real-time 3D rendering.
 
 **Main technologies:** C++, raylib, and FastNoiseLite.
 
