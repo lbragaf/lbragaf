@@ -4,7 +4,7 @@
 
 </div>
 
-## 👋 About me
+## 🎓 About me
 
 I'm a **Computer Science student at IFSP** interested in software development, mobile applications, and game development. I enjoy learning by building things, experimenting with different technologies, and turning ideas into practical projects.
 
@@ -69,15 +69,15 @@ A mobile application focused on making journeys safer through technology. It all
 
 [![Explore RotaCerta](https://img.shields.io/badge/Explore-RotaCerta-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lbragaf/RotaCerta)
 
+
 ## 📊 GitHub activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lbragaf&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lbragaf&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lbragaf&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lbragaf&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
 </div>
-
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=lbragaf&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+  <img width="70%" src="https://streak-stats.demolab.com/?user=lbragaf&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
 ## 🐍 Contribution snake
